@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<web-app xmlns="https://jakarta.ee"
+         xmlns:xsi="http://www.w3.org"
+         xsi:schemaLocation="https://jakarta.ee https://jakarta.ee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>Tennis Match Scoreboard</display-name>
+
+    <!-- 1. Указываем Tomcat, что статику нужно отдавать напрямую, а не через HomeServlet -->
+    <servlet-mapping>
+        <servlet-name>default</servlet-name>
+        <url-pattern>/css/*</url-pattern>
+        <url-pattern>/images/*</url-pattern>
+        <url-pattern>/js/*</url-pattern>
+    </servlet-mapping>
+
+    <!-- 2. Опционально: можно указать главную страницу, если зайти просто на / -->
+    <welcome-file-list>
+        <welcome-file>index.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
